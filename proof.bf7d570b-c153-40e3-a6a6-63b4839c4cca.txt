@@ -2,5 +2,5 @@ DoD VDP authorized subdomain takeover proof - by magniquick(er).
 Subdomain: oidc.staging.fusion.navy.mil
 Proof: proof.bf7d570b-c153-40e3-a6a6-63b4839c4cca.txt
 Claimed via GitHub Pages custom-domain registration (dangling CNAME -> usnakenyon.github.io).
-Researcher: Magniquick (magniquicker) on HackerOne.
+Researcher: Magniquicker on HackerOne (Magniquick elsewhere).
 Date: 2026-12-30. Harmless marker file for an authorized vulnerability disclosure. No data accessed, no content altered.
